@@ -1,4 +1,4 @@
-Hi, I'm CR the project lead for [Paysum.io](https://paysum.io]
+Hi, I'm CR the project lead for [Paysum](https://paysum.io)
 
 I'm a certified NVQ Level 3 electrician working with the city. Coding is what I do after dark.
 
